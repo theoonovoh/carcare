@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  make: MyString
+  model: MyString
+  year: 1
+  license_plate: MyString
+  current_mileage: 1
+  vin: MyString
+  purchase_date: 2025-03-30
+  notes: MyText
+
+two:
+  user: two
+  make: MyString
+  model: MyString
+  year: 1
+  license_plate: MyString
+  current_mileage: 1
+  vin: MyString
+  purchase_date: 2025-03-30
+  notes: MyText
